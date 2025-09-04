@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Summary Table</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Summary Table</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="form.html">Form</a>
+      <a href="cards.html">Cards</a>
+    </nav>
+  </header>
+
+  <main>
+    <input type="text" id="tableSearch" placeholder="Search students...">
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th><th>Programme</th><th>Year</th><th>Interests</th><th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="summaryBody"></tbody>
+    </table>
+  </main>
+
+  <script src="script.js"></script>
+  <script>
+    displayTable();
+    document.getElementById("tableSearch").addEventListener("input", displayTable);
+  </script>
+</body>
+</html>

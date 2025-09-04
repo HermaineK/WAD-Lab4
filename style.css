@@ -1,0 +1,135 @@
+/* all pages layout */
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: white;
+  color: #003366;
+}
+
+header {
+  background: #003366;
+  color: white;
+  padding: 0.5rem;
+  text-align: center;
+}
+
+#uniLogo {
+  max-height: 70px;
+  margin-bottom: 5px;
+}
+
+header nav a {
+  margin: 0 10px;
+  color: #ffcc00;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+header nav a:hover {
+  text-decoration: underline;
+}
+
+/* homepage buttons */
+.menu-horizontal {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  background: #003366;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #002244;
+}
+
+/* form styling */
+form {
+  max-width: 500px;
+  margin: auto;
+  background: #f5f9ff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+label {
+  font-weight: bold;
+  display: block;
+  margin-top: 10px;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.checkbox-group {
+  display: flex;
+  gap: 1rem;
+  margin: 5px 0 15px 0;
+}
+
+.error {
+  color: red;
+  font-size: 0.8rem;
+}
+
+.success {
+  color: green;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* card styling */
+#cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.card-person {
+  width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 1rem;
+  background: #ffffff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.card-person img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: #f5f9ff;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+th {
+  background: #003366;
+  color: white;
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile Cards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Profile Cards</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="form.html">Form</a>
+      <a href="summary.html">Summary Table</a>
+    </nav>
+  </header>
+
+  <main>
+    <input type="text" id="cardSearch" placeholder="Search students...">
+    <div id="cards"></div>
+  </main>
+
+  <script src="script.js"></script>
+  <script>
+    displayCards();
+    document.getElementById("cardSearch").addEventListener("input", displayCards);
+  </script>
+</body>
+</html>
